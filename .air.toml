@@ -1,0 +1,13 @@
+root = "."
+tmp_dir = ".air"
+
+[build]
+cmd = "go build -o .air/server-run.exe ./cmd/server"
+bin = ".air/server-run.exe"
+include_ext = ["go", "yaml"]
+exclude_dir = [".air", ".gocache", ".codex-cache"]
+delay = 500
+stop_on_error = true
+
+[log]
+time = true

@@ -1,0 +1,3 @@
+database_url: postgresql://postgres:postgres@127.0.0.1:5432/go_server_template_prod?sslmode=disable
+listen_addr: :40461
+public_api_base_url: https://api.example.com

@@ -1,0 +1,9 @@
+.air/
+.codex-cache/
+.gocache/
+tmp/
+*.exe
+*.exe~
+*.log
+server-run
+server-run.exe
